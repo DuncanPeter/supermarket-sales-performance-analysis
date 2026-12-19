@@ -71,7 +71,7 @@ Invoice ID checks also found no duplicate transaction IDs.
 ## Dashboard
 
 The Excel dashboard presents six KPI cards and six visualisations covering branch performance, product-line revenue, monthly trends, weekday performance, payment methods and gender-based revenue contribution.
-
+![Supermarket Sales Performance Dashboard](supermarket-sales-dashboard.png)
 ## Project Files
 
 - `Supermarket_Sales_Performance_Analysis.xlsx` – Excel workbook containing the analysis and dashboard.
